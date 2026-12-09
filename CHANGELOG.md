@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.3.7](https://github.com/rancher/terraform-null-rke2-install/compare/v1.3.6...v1.3.7) (2026-12-09)
+
+
+### Bug Fixes
+
+* bump aws-actions/configure-aws-credentials from 6.2.4 to 6.3.0 ([#199](https://github.com/rancher/terraform-null-rke2-install/issues/199)) ([3ef62cd](https://github.com/rancher/terraform-null-rke2-install/commit/3ef62cd2464150af1767b6046878618197866401))
+* bump aws-actions/configure-aws-credentials from 6.3.0 to 6.3.2 ([#205](https://github.com/rancher/terraform-null-rke2-install/issues/205)) ([256bdcd](https://github.com/rancher/terraform-null-rke2-install/commit/256bdcda70b7c92b4969f425783b23baa9c78d14))
+* bump rancher-eio/read-vault-secrets ([#202](https://github.com/rancher/terraform-null-rke2-install/issues/202)) ([c1d0185](https://github.com/rancher/terraform-null-rke2-install/commit/c1d018561b14337e3c1896c46ab0835c110b29a8))
+* bump rancher-eio/read-vault-secrets ([#203](https://github.com/rancher/terraform-null-rke2-install/issues/203)) ([8286cda](https://github.com/rancher/terraform-null-rke2-install/commit/8286cda0a79d95de53dca92a0db3ce9ef2511bc3))
+
 ## [1.3.6](https://github.com/rancher/terraform-null-rke2-install/compare/v1.3.5...v1.3.6) (2026-09-18)
 
 
